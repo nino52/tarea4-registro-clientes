@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro de Clientes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Registro de Clientes</h1>
+    <button id="btn-logout">Cerrar sesión</button>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="btn-new">+ Nuevo Cliente</button>
+      <input id="search" placeholder="Buscar por nombre o email" />
+    </section>
+
+    <section id="list-section">
+      <table id="clients-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Teléfono</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="clients-tbody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal" class="hidden">
+    <form id="client-form">
+      <h2 id="modal-title">Nuevo Cliente</h2>
+
+      <input type="hidden" id="client-id" />
+
+      <div class="input-group">
+        <label>Nombre</label>
+        <input id="name" required minlength="3" />
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input id="email" type="email" required />
+      </div>
+
+      <div class="input-group">
+        <label>Teléfono</label>
+        <input id="phone" required />
+      </div>
+
+      <div class="input-group">
+        <label>Dirección</label>
+        <input id="address" />
+      </div>
+
+      <div class="input-group">
+        <label>Fecha registro</label>
+        <input id="date" type="date" required />
+      </div>
+
+      <div class="modal-actions">
+        <button type="submit" id="save-btn">Guardar</button>
+        <button type="button" id="cancel-btn">Cancelar</button>
+      </div>
+    </form>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

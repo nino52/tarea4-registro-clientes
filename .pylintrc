@@ -1,0 +1,10 @@
+[MESSAGES CONTROL]
+disable=
+    missing-module-docstring,
+    missing-function-docstring,
+    unused-import,
+    wrong-import-order,
+    no-member
+
+[MASTER]
+ignore=venv
